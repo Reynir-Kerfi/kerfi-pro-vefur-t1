@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerfi.Pro – Tölvur, net og rafmagn</title>
+<meta name="description" content="Kerfi.Pro: aðstoð við tölvur, net og rafmagn fyrir heimili og fyrirtæki. Sími 770-0717.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and plain: a local helper you can just call
+   IDEA the company's own business card and toolbox: navy card, cyan "Pro", the phone number as the hero
+   PICTURE one illustrated desk scene: laptop, Wi-Fi router and wall socket, the three services in one look
+   COLOUR Kerfi navy #1A2B6D dominant, white support, Kerfi cyan #00ADEF as the one accent
+   TYPE Archivo 800 (close to the Arial Black wordmark) + Source Sans 3 at 18px for easy reading
+   LAYOUT laptop: text and phone left, scene right in one navy field; phone: title, number, buttons, then scene */
+:root{color-scheme:light dark;--navy:#1A2B6D;--navy2:#13205a;--cyan:#00ADEF;--onc:#06123d;--bg:light-dark(#ffffff,#0b1230);--ink:light-dark(#0f1733,#eef2fb);--muted:light-dark(#46527a,#b7c1dd);--card:light-dark(#f3f6fc,#131c44);--line:light-dark(#d7deee,#2a3670);--link:light-dark(#00699a,#5fcaf6);--tint:light-dark(#e6f5fd,#0f1f47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Black",Arial,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--link)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;padding:10px 22px;border-radius:14px;font:700 19px/1.15 "Source Sans 3",system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;text-align:center}
+.btn small{font-weight:600;font-size:14px;opacity:.85}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.b-call{background:var(--cyan);color:var(--onc)}
+.b-call:hover{background:#3cc3f5}
+.b-msg{background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.b-msg:hover{background:rgba(255,255,255,.1)}
+.nw{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.logo{display:flex;flex-direction:column;color:#fff;text-decoration:none;line-height:1}
+.logo b{font:900 26px/1 "Arial Black",Archivo,Arial,sans-serif;letter-spacing:-.01em}
+.logo b span{color:var(--cyan)}
+.logo i{font:600 12.5px/1 "Source Sans 3",sans-serif;font-style:normal;opacity:.8;margin-top:5px;letter-spacing:.01em}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{color:#fff;text-decoration:none;padding:10px 0;font-weight:600;font-size:17px}
+.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.nav .tel{display:inline-flex;align-items:center;gap:8px;background:var(--cyan);color:var(--onc);padding:0 16px;min-height:46px;border-radius:12px;font-weight:700}
+.nav .tel:hover{text-decoration:none;background:#3cc3f5}
+.nav .tel svg{width:18px;height:18px}
+@media(max-width:820px){.nav .lnk{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#efst" aria-label="Kerfi.Pro, efst á síðu"><b>Kerfi.<span>Pro</span></b><i>Tölvur · Hugbúnaður · Net</i></a>
+    <nav class="nav" aria-label="Aðalvalmynd">
+      <a class="lnk" href="#thjonusta">Þjónusta</a>
+      <a class="lnk" href="#fyrirtaeki">Fyrir fyrirtæki</a>
+      <a class="lnk" href="#samband">Hafðu samband</a>
+      <a class="tel" href="tel:+3547700717" aria-label="Hringja í 770-0717"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="nw">770-0717</span></a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(28px,5vw,72px);padding-bottom:clamp(28px,5vw,72px)}
+.hero h1{font-size:clamp(34px,5.4vw,60px);color:#fff}
+.sub{font-size:clamp(20px,2.2vw,24px);margin:14px 0 0;color:#dbe4ff;font-weight:600}
+.phone{margin:26px 0 0;display:flex;flex-direction:column;gap:2px}
+.phone span{font-size:16px;color:#c6d2f5}
+.phone a{padding:5px 0;font:800 clamp(38px,5vw,54px)/1 Archivo,"Arial Black",sans-serif;color:#fff;text-decoration:none;letter-spacing:-.01em;white-space:nowrap;width:max-content}
+.phone a:hover{color:var(--cyan)}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px;max-width:480px}
+.since{margin:18px 0 0;font-size:16px;color:#c6d2f5}
+.scene{position:relative;aspect-ratio:640/460;width:100%;border-radius:22px;overflow:hidden;background:#24388a;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.scene{max-width:640px}}
+@media(max-width:600px){.acts{max-width:none}}
+@media(max-width:374px){.acts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="efst">
+  <div class="wrap">
+    <div>
+      <h1>Aðstoð við tölvur, net og rafmagn</h1>
+      <p class="sub">Fyrir heimili og fyrirtæki.</p>
+      <p class="phone"><span>Hringdu í síma</span><a href="tel:+3547700717">770-0717</a></p>
+      <div class="acts">
+        <a class="btn b-call" href="tel:+3547700717">Hringja</a>
+        <a class="btn b-msg" href="mailto:info@kerfi.pro?subject=Fyrirspurn%20af%20vefnum">Senda skilaboð<small>Opnar tölvupóst</small></a>
+      </div>
+      <p class="since">Tækniaðstoð síðan 2007.</p>
+    </div>
+    <div class="scene">
+      <svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Teikning af skrifborði með fartölvu, netbeini sem sendir Wi‑Fi og rafmagnsinnstungu á veggnum">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c4296"/><stop offset="1" stop-color="#1d2f78"/></linearGradient>
+          <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c1f7"/><stop offset="1" stop-color="#0a86c6"/></linearGradient>
+          <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e9f6"/><stop offset="1" stop-color="#c7d1ea"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#00ADEF" stop-opacity=".28"/><stop offset="1" stop-color="#00ADEF" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="640" height="460" fill="url(#wall)"/>
+        <circle cx="330" cy="215" r="230" fill="url(#glow)"/>
+        <g>
+          <rect x="262" y="34" width="150" height="92" rx="6" fill="#0f1a4a" opacity=".35" transform="translate(5 6)"/>
+          <rect x="262" y="34" width="150" height="92" rx="6" fill="#f4f7fd"/>
+          <rect x="272" y="44" width="130" height="72" rx="3" fill="#9fd9f5"/>
+          <circle cx="378" cy="62" r="9" fill="#ffffff"/>
+          <path d="M272 116 L310 74 L330 92 L352 66 L402 116 Z" fill="#1A2B6D"/>
+          <path d="M310 74 L320 85 L313 84 L304 81 Z M352 66 L364 80 L356 78 L346 73 Z" fill="#ffffff"/>
+          <rect x="272" y="104" width="130" height="12" fill="#2c4296"/>
+        </g>
+        <!-- wall socket -->
+        <g>
+          <rect x="62" y="176" width="84" height="104" rx="14" fill="#c9d3ea"/>
+          <rect x="62" y="176" width="84" height="98" rx="14" fill="#eef2fa"/>
+          <circle cx="104" cy="225" r="27" fill="#d3dbee"/>
+          <circle cx="104" cy="225" r="27" fill="none" stroke="#bcc7e2" stroke-width="2"/>
+          <rect x="90" y="206" width="28" height="44" rx="10" fill="#1A2B6D"/>
+          <rect x="94" y="210" width="20" height="12" rx="5" fill="#2c4296"/>
+        </g>
+        <path d="M104 250 C104 300 150 312 190 318 S250 330 262 340" fill="none" stroke="#0b1440" stroke-width="7" stroke-linecap="round"/>
+        <!-- desk -->
+        <rect x="0" y="340" width="640" height="120" fill="url(#desk)"/>
+        <rect x="0" y="340" width="640" height="10" fill="#f5f8fd"/>
+        <rect x="0" y="350" width="640" height="6" fill="#b5c1df" opacity=".6"/>
+        <!-- mug -->
+        <g>
+          <ellipse cx="150" cy="342" rx="34" ry="6" fill="#9fb0d6" opacity=".6"/>
+          <path d="M176 300 h12 a16 16 0 0 1 0 32 h-10" fill="none" stroke="#e9eef9" stroke-width="7"/>
+          <rect x="124" y="284" width="54" height="58" rx="9" fill="#ffffff"/>
+          <rect x="162" y="284" width="16" height="58" rx="6" fill="#dbe3f3"/>
+          <rect x="124" y="304" width="54" height="10" fill="#00ADEF"/>
+          <path d="M144 272 q-7 -9 0 -18 M158 272 q-7 -9 0 -18" fill="none" stroke="#c8d4f2" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+        </g>
+        <!-- laptop -->
+        <ellipse cx="335" cy="346" rx="170" ry="9" fill="#9fb0d6" opacity=".55"/>
+        <rect x="212" y="148" width="250" height="180" rx="12" fill="#0d1744"/>
+        <rect x="212" y="148" width="250" height="6" rx="3" fill="#2b3b7e"/>
+        <rect x="224" y="161" width="226" height="154" rx="5" fill="url(#scr)"/>
+        <rect x="246" y="183" width="182" height="110" rx="9" fill="#ffffff"/>
+        <rect x="246" y="183" width="182" height="22" rx="9" fill="#e6eefb"/>
+        <rect x="246" y="196" width="182" height="9" fill="#e6eefb"/>
+        <circle cx="260" cy="194" r="4" fill="#b8c6e6"/><circle cx="273" cy="194" r="4" fill="#b8c6e6"/><circle cx="286" cy="194" r="4" fill="#b8c6e6"/>
+        <circle cx="287" cy="248" r="24" fill="#00ADEF"/>
+        <path d="M276 248 l8 8 l15 -16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="324" y="230" width="86" height="10" rx="5" fill="#1A2B6D"/>
+        <rect x="324" y="248" width="66" height="9" rx="4.5" fill="#c3cfe9"/>
+        <rect x="324" y="264" width="76" height="9" rx="4.5" fill="#c3cfe9"/>
+        <path d="M186 328 H488 L508 346 H166 Z" fill="#d7dff1"/>
+        <path d="M186 328 H488 L492 332 H182 Z" fill="#f4f7fd"/>
+        <rect x="306" y="333" width="62" height="5" rx="2.5" fill="#b6c3e2"/>
+        <!-- router -->
+        <g>
+          <rect x="530" y="228" width="7" height="76" rx="3.5" fill="#dfe6f5" transform="rotate(-12 533 304)"/>
+          <rect x="590" y="228" width="7" height="76" rx="3.5" fill="#dfe6f5" transform="rotate(12 593 304)"/>
+          <ellipse cx="566" cy="345" rx="64" ry="7" fill="#9fb0d6" opacity=".6"/>
+          <rect x="512" y="296" width="110" height="46" rx="10" fill="#cfd8ee"/>
+          <rect x="512" y="296" width="110" height="38" rx="10" fill="#f4f7fd"/>
+          <circle cx="534" cy="316" r="4.5" fill="#00ADEF"/><circle cx="550" cy="316" r="4.5" fill="#00ADEF"/><circle cx="566" cy="316" r="4.5" fill="#00ADEF"/><circle cx="582" cy="316" r="4.5" fill="#7fd6f7"/>
+        </g>
+        <g fill="none" stroke="#00ADEF" stroke-linecap="round" stroke-width="9">
+          <path d="M546 206 a28 28 0 0 1 40 0"/>
+          <path d="M528 186 a54 54 0 0 1 76 0" opacity=".75"/>
+          <path d="M510 166 a80 80 0 0 1 112 0" opacity=".5"/>
+        </g>
+        <circle cx="566" cy="226" r="7" fill="#00ADEF"/>
+        <!-- small bolt badge on socket -->
+        <circle cx="146" cy="176" r="19" fill="#00ADEF"/>
+        <path d="M149 163 l-11 16 h8 l-3 11 l11 -16 h-8 z" fill="#06123d"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(36px,5vw,72px)}
+.svc h2,.biz h2,.cnt h2{font-size:clamp(30px,3.6vw,44px)}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--muted);margin:12px 0 0;max-width:62ch}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 24px 26px;display:flex;flex-direction:column}
+.ico{width:58px;height:58px;border-radius:16px;background:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:32px;height:32px}
+.card h3{font-size:clamp(24px,2.2vw,28px)}
+.card p{margin:10px 0 0}
+.card ul{margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:10px}
+.card li{position:relative;padding-left:28px;font-size:17px}
+.card li::before{content:"";position:absolute;left:2px;top:.42em;width:14px;height:8px;border-left:3px solid var(--link);border-bottom:3px solid var(--link);transform:rotate(-45deg)}
+.ask{margin:auto 0 0;padding-top:18px;font-size:16px;color:var(--muted)}
+.ask q{color:var(--ink);font-style:italic;quotes:"„" "“"}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:620px) and (max-width:900px){.card{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20px}.card .ico{grid-row:span 4}.card ul{grid-column:2}.card .ask{grid-column:2}}
+</style>
+<section id="thjonusta" class="wrap svc">
+  <h2>Hvað getum við hjálpað með?</h2>
+  <p class="lead">Þú þarft ekki að kunna tækniorðin. Lýstu bara vandanum með þínum eigin orðum og við tökum það þaðan.</p>
+  <div class="cards">
+    <article class="card">
+      <div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#00ADEF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="2"/><path d="M12 27h8M16 22v5"/></svg></div>
+      <h3>Tölvuaðstoð</h3>
+      <p>Þegar tölvan, prentarinn eða forritin gera ekki það sem þau eiga að gera.</p>
+      <ul>
+        <li>Setja upp nýja tölvu, prentara eða snjalltæki</li>
+        <li>Setja upp og stilla forrit</li>
+        <li>Laga bilanir, t.d. þegar eitthvað vill ekki tengjast</li>
+        <li>Reglulegt viðhald svo allt gangi vel</li>
+      </ul>
+      <p class="ask">Til dæmis: <q>Prentarinn finnur ekki tölvuna.</q></p>
+    </article>
+    <article class="card">
+      <div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#00ADEF" stroke-width="2.8" stroke-linecap="round"><path d="M5 12a16 16 0 0 1 22 0M9 17a10 10 0 0 1 14 0M13 22a4.5 4.5 0 0 1 6 0"/><circle cx="16" cy="26" r="1.4" fill="#00ADEF"/></svg></div>
+      <h3>Net og Wi‑Fi</h3>
+      <p>Stöðugt og öruggt net, heima og í vinnunni.</p>
+      <ul>
+        <li>Setja upp heimanet og Wi‑Fi</li>
+        <li>Bæta netið svo tengingin verði stöðugri</li>
+        <li>Öryggisstillingar sem verja netið gegn netárásum</li>
+        <li>Uppfærslur og reglulegt viðhald</li>
+      </ul>
+      <p class="ask">Til dæmis: <q>Netið dettur alltaf út inni í svefnherbergi.</q></p>
+    </article>
+    <article class="card">
+      <div class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="#00ADEF"><path d="M18.5 3 7 18h7.5L12 29l13-16.5h-7.6z"/></svg></div>
+      <h3>Rafmagn</h3>
+      <p>Við vinnum smærri verk í rafmagni.</p>
+      <ul>
+        <li>Skipta um tengla</li>
+        <li>Minni viðgerðir og lagfæringar</li>
+      </ul>
+      <p class="ask">Til dæmis: <q>Tengillinn í stofunni er brotinn.</q></p>
+    </article>
+  </div>
+</section>
+
+<style>
+.biz{background:var(--tint);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.biz .wrap{padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(36px,5vw,72px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tag{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:15px;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.biz .btn{margin-top:24px;background:var(--navy);color:#fff;white-space:nowrap;flex-direction:row;gap:6px}
+@media(max-width:900px){.biz .btn{width:100%;max-width:420px}}
+.biz .btn:hover{background:var(--navy2)}
+.blist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:0;padding:0;list-style:none}
+.blist li{padding:16px 0;border-top:1px solid var(--line)}
+.blist b{display:block;font-family:Archivo,"Arial Black",sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.blist span{display:block;color:var(--muted);font-size:17px;margin-top:3px}
+@media(max-width:900px){.biz .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.blist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="biz" id="fyrirtaeki">
+  <div class="wrap">
+    <div>
+      <span class="tag">Fyrir fyrirtæki</span>
+      <h2>Tæknin í rekstrinum, á einum stað</h2>
+      <p class="lead">Skrifstofur, verslanir og önnur fyrirtæki fá aðstoð með tölvur, net, posakerfi og rafmagn. Eitt símanúmer fyrir allt saman.</p>
+      <a class="btn" href="tel:+3547700717">Hringja: <span class="nw">770-0717</span></a>
+    </div>
+    <ul class="blist">
+      <li><b>Tölvur og skrifstofutæki</b><span>Uppsetning á tölvum, prenturum og öðrum tækjum.</span></li>
+      <li><b>Forrit fyrir reksturinn</b><span>Uppsetning og stillingar á hugbúnaðinum sem þið notið.</span></li>
+      <li><b>Posakerfi</b><span>Uppsetning, uppfærslur, viðhald og hjálp þegar posinn bilar.</span></li>
+      <li><b>Net og öryggi</b><span>Netuppsetning, öryggisstillingar og reglulegar uppfærslur.</span></li>
+      <li><b>Skjöl og gögn</b><span>Rafræn kerfi fyrir skjöl og gögn, sett upp eftir ykkar þörfum.</span></li>
+      <li><b>Ráðgjöf</b><span>Hjálp við að velja réttan búnað og hugbúnað.</span></li>
+      <li><b>Aðstoð eftir þörfum</b><span>Fjaraðstoð í gegnum netið eða heimsókn á staðinn.</span></li>
+      <li><b>Rafmagn</b><span>Smærri verk og lagfæringar.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.cnt{background:var(--navy);color:#fff}
+.cnt .wrap{padding-top:clamp(40px,5vw,80px);padding-bottom:clamp(40px,5vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cnt .lead{color:#d3ddfb}
+.about{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:17px;color:#d3ddfb}
+.about b{color:#fff}
+.rows{display:grid;gap:16px}
+.row{background:var(--navy2);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:22px}
+.row .k{font-size:16px;color:#c6d2f5;margin:0}
+.row .v{display:block;padding:8px 0;font:800 clamp(28px,3.4vw,40px)/1.1 Archivo,"Arial Black",sans-serif;color:#fff;text-decoration:none;margin:0 0 12px;overflow-wrap:anywhere}
+.row .v:hover{color:var(--cyan)}
+.rb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.cp{min-height:58px;padding:0 18px;border-radius:14px;border:2px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:600 17px "Source Sans 3",sans-serif;cursor:pointer}
+.cp:hover{background:rgba(255,255,255,.1)}
+.note{margin:14px 0 0;font-size:15px;color:#c6d2f5}
+@media(max-width:860px){.cnt .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cnt" id="samband">
+  <div class="wrap">
+    <div>
+      <h2>Hafðu samband</h2>
+      <p class="lead">Hringdu eða sendu okkur línu. Segðu frá því sem er að með þínum orðum, það er alveg nóg.</p>
+      <p class="about"><b>Um Kerfi.</b> Við höfum veitt tækniaðstoð síðan 2007. Hjá okkur vinna tölvusérfræðingar, rafvirkjar og viðskiptafræðingar.</p>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <p class="k">Sími</p>
+        <a class="v" href="tel:+3547700717">770-0717</a>
+        <div class="rb">
+          <a class="btn b-call" href="tel:+3547700717">Hringja</a>
+          <button class="cp" type="button" data-copy="770-0717" aria-label="Afrita símanúmerið 770-0717">Afrita</button>
+        </div>
+      </div>
+      <div class="row">
+        <p class="k">Skilaboð í tölvupósti</p>
+        <a class="v" href="mailto:info@kerfi.pro?subject=Fyrirspurn%20af%20vefnum">info@kerfi.pro</a>
+        <div class="rb">
+          <a class="btn b-msg" href="mailto:info@kerfi.pro?subject=Fyrirspurn%20af%20vefnum">Senda skilaboð<small>Opnar tölvupóst</small></a>
+          <button class="cp" type="button" data-copy="info@kerfi.pro" aria-label="Afrita netfangið info@kerfi.pro">Afrita</button>
+        </div>
+        <p class="note">Hnappurinn opnar tölvupóstforritið þitt. Engin skilaboð eru send beint af þessari síðu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:#0f1a4a;color:#c6d2f5;font-size:16px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:max(22px,env(safe-area-inset-bottom,0px))}
+.foot a{color:#fff}
+.foot .logo b{font-size:20px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <span class="logo"><b>Kerfi.<span>Pro</span></b></span>
+    <span>Sími <a href="tel:+3547700717" class="nw">770-0717</a></span>
+    <span><a href="mailto:info@kerfi.pro">info@kerfi.pro</a></span>
+    <span>© <span id="yr">2026</span> Kerfi</span>
+  </div>
+</footer>
+
+<script>
+{
+  const yr = document.getElementById('yr');
+  if (yr) yr.textContent = String(new Date().getFullYear());
+  for (const b of document.querySelectorAll('.cp')) {
+    b.addEventListener('click', async () => {
+      const t = b.dataset.copy, old = 'Afrita';
+      try { await navigator.clipboard.writeText(t); b.textContent = 'Afritað'; }
+      catch (e) { b.textContent = t; }
+      setTimeout(() => { b.textContent = old; }, 2200);
+    });
+  }
+}
+</script>
+</body>
+</html>
